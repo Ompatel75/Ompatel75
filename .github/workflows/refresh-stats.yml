@@ -13,8 +13,8 @@ on:
       - '.github/workflows/refresh-stats.yml'
 
 concurrency:
-  group: refresh-cp-stats
-  cancel-in-progress: true
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write

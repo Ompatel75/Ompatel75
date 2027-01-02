@@ -90,9 +90,9 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>StayBnB</strong> &nbsp;<sub><code>Database Engineering</code></sub><br/>
-      <sub>Normalized relational schema featuring ER modeling, BCNF decomposition, window functions, and analytical SQL queries.</sub><br/>
-      <sub><code>PostgreSQL</code> · <code>SQL</code> · <code>pgAdmin</code></sub>
+      <strong><a href="https://github.com/Ompatel75/Prompt_IQ">PromptIQ</a></strong> &nbsp;<sub><code>LLM Compression Engine</code></sub><br/>
+      <sub>LLMLingua-inspired token-level prompt compressor scoring surprisal locally with GPT-2 Small to cut token cost before forwarding to OpenAI/Gemini APIs.</sub><br/>
+      <sub><code>Python</code> · <code>FastAPI</code> · <code>React</code> · <code>TypeScript</code> · <code>GPT-2</code> · <code>Docker</code></sub>
     </td>
     <td width="50%" valign="top">
       <strong>AI Software Risk Analyzer</strong> &nbsp;<sub><code>Team Project</code></sub><br/>

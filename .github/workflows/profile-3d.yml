@@ -12,8 +12,8 @@ on:
       - '.github/workflows/profile-3d.yml'
 
 concurrency:
-  group: profile-3d-contrib
-  cancel-in-progress: true
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write

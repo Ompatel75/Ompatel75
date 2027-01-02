@@ -12,8 +12,8 @@ on:
       - '.github/workflows/snake.yml'
 
 concurrency:
-  group: generate-snake
-  cancel-in-progress: true
+  group: profile-assets-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
