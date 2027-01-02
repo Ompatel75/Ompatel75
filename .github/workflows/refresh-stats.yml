@@ -1,0 +1,55 @@
+name: Refresh CP Stats
+
+on:
+  schedule:
+    # Daily at 00:05 UTC
+    - cron: '5 0 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, master, side]
+    paths:
+      - 'scripts/refresh-stats.mjs'
+      - 'scripts/generate-cp-cards.mjs'
+      - '.github/workflows/refresh-stats.yml'
+
+concurrency:
+  group: refresh-cp-stats
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    name: Fetch CP stats & rebuild telemetry cards
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch live stats & generate CP cards SVG
+        env:
+          CF_HANDLE: OmPatel75
+          LC_HANDLE: om_patel11
+          AC_HANDLE: Om_patel07
+          CC_HANDLE: om_patel_007
+        run: node scripts/refresh-stats.mjs
+
+      - name: Commit & push updated stats
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/stats.json data/cache/ assets/cp-cards.svg
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: refresh CP stats [skip ci]"
+            git push
+          fi
