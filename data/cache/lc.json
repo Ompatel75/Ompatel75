@@ -1,123 +1,9 @@
 {
-  "fetchedAt": "2026-11-02T22:26:40.260Z",
+  "fetchedAt": "2027-01-02T05:11:16.514Z",
   "handle": "om_patel11",
-  "ranking": 214435,
-  "totalSolved": 504,
-  "easySolved": 140,
-  "mediumSolved": 293,
-  "hardSolved": 71,
+  "totalSolved": 507,
+  "rating": 2036,
   "badge": "Knight",
-  "contestHistory": [
-    {
-      "date": "2025-10-11",
-      "rating": 1616,
-      "rank": 3540,
-      "contest": "Biweekly Contest 167"
-    },
-    {
-      "date": "2026-01-18",
-      "rating": 1604,
-      "rank": 11997,
-      "contest": "Weekly Contest 485"
-    },
-    {
-      "date": "2026-01-31",
-      "rating": 1657,
-      "rank": 4448,
-      "contest": "Biweekly Contest 175"
-    },
-    {
-      "date": "2026-02-14",
-      "rating": 1688,
-      "rank": 5619,
-      "contest": "Biweekly Contest 176"
-    },
-    {
-      "date": "2026-03-28",
-      "rating": 1704,
-      "rank": 6304,
-      "contest": "Biweekly Contest 179"
-    },
-    {
-      "date": "2026-04-11",
-      "rating": 1738,
-      "rank": 3674,
-      "contest": "Biweekly Contest 180"
-    },
-    {
-      "date": "2026-04-25",
-      "rating": 1801,
-      "rank": 667,
-      "contest": "Biweekly Contest 181"
-    },
-    {
-      "date": "2026-05-17",
-      "rating": 1807,
-      "rank": 4834,
-      "contest": "Weekly Contest 502"
-    },
-    {
-      "date": "2026-05-24",
-      "rating": 1822,
-      "rank": 3647,
-      "contest": "Weekly Contest 503"
-    },
-    {
-      "date": "2026-06-06",
-      "rating": 1845,
-      "rank": 2696,
-      "contest": "Biweekly Contest 184"
-    },
-    {
-      "date": "2026-06-07",
-      "rating": 1870,
-      "rank": 2414,
-      "contest": "Weekly Contest 505"
-    },
-    {
-      "date": "2026-06-20",
-      "rating": 1891,
-      "rank": 2268,
-      "contest": "Biweekly Contest 185"
-    },
-    {
-      "date": "2026-06-21",
-      "rating": 1917,
-      "rank": 1860,
-      "contest": "Weekly Contest 507"
-    },
-    {
-      "date": "2026-07-04",
-      "rating": 1919,
-      "rank": 3540,
-      "contest": "Biweekly Contest 186"
-    },
-    {
-      "date": "2026-08-15",
-      "rating": 1950,
-      "rank": 1242,
-      "contest": "Biweekly Contest 189"
-    },
-    {
-      "date": "2026-09-12",
-      "rating": 2004,
-      "rank": 368,
-      "contest": "Biweekly Contest 191"
-    },
-    {
-      "date": "2026-09-26",
-      "rating": 2021,
-      "rank": 1060,
-      "contest": "Biweekly Contest 192"
-    },
-    {
-      "date": "2026-10-25",
-      "rating": 2051,
-      "rank": 690,
-      "contest": "Weekly Contest 525"
-    }
-  ],
-  "currentContestRating": 2051,
   "dailyAC": {
     "2026-01-07": 11,
     "2026-01-08": 9,
@@ -262,6 +148,8 @@
     "2026-09-27": 2,
     "2026-10-14": 2,
     "2026-10-25": 9,
-    "2026-10-26": 1
+    "2026-10-26": 1,
+    "2026-11-07": 1,
+    "2026-12-05": 9
   }
 }
